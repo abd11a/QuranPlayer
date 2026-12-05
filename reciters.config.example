@@ -1,0 +1,78 @@
+// ============================================================================
+// REMINDUS / QURANPLAYER — CONFIGURATION FILE
+// ============================================================================
+//
+// Recommended syntax highlighting: Pascal
+//
+// Lines beginning with // are comments.
+// To disable a reciter, comment out its declaration.
+//
+// Reciter parameters:
+//   name    - Unique internal identifier.
+//   title   - Display name in the application.
+//   pattern - Local file path or HTTPS URL.
+//
+// Surah number placeholders:
+//   {n}     - Unpadded number    (1, 2, 3 ... 114)
+//   {nn}    - Two-digit number   (01, 02, 03 ... 114)
+//   {nnn}   - Three-digit number (001, 002, 003 ... 114)
+//
+// Reciters are displayed in the order defined below.
+// This order also determines the playback sequence in By Surah mode.
+
+
+// ============================================================================
+// AUTHORIZED STREAMING DOMAINS
+// ============================================================================
+// Comma-separated list of trusted domains permitted for HTTPS audio streaming.
+
+allowed_play_domains="download.quranicaudio.com, everyayah.com, qurani.io, download.tvquran.com, cdn.mp3quran.net"
+
+
+// ============================================================================
+// QURAN RECITATIONS
+// ============================================================================
+
+// --- LOCAL RECORDINGS -------------------------------------------------------
+// Relative paths are resolved from the media/ directory.
+
+// reciter (name=shurym_local,			title="Saud Al-Shuraim",			pattern="Quran/Shurym/{nnn}.mp3")
+// reciter (name=AliJabir80,			title="Ali Jabir 80",				pattern="Quran/AliJabir80/{nnn}.mp3")
+
+
+// --- QURANICAUDIO.COM — HISTORICAL RECORDINGS --------------------------------
+
+reciter (name=makkah_1414,				title="Makkah 1414AH",				pattern="https://download.quranicaudio.com/quran/makkah_1414/{nnn}.mp3")
+
+
+// --- MP3QURAN.NET -----------------------------------------------------------
+
+reciter (name=mp3q_bukhatir,			title="Salah Bukhatir",			pattern="https://cdn.mp3quran.net/audio/salah-bukhatir/r1/{nnn}.mp3")
+reciter (name=mp3q_ghamdi,				title="Saad Al-Ghamdi",			pattern="https://cdn.mp3quran.net/audio/saad-ghamdi/r1/{nnn}.mp3")
+reciter (name=mp3q_idriss_abkar,		title="Idriss Abkar",			pattern="https://cdn.mp3quran.net/audio/idrees-abkar/r1/{nnn}.mp3")
+reciter (name=mp3q_kurdi,				title="Raad Kurdi",				pattern="https://cdn.mp3quran.net/audio/raad-kurdi/r1/{nnn}.mp3")
+reciter (name=mp3q_shatri,				title="Abu Bakr Al Shatri",		pattern="https://cdn.mp3quran.net/audio/abubakr-shatri/r1/{nnn}.mp3")
+reciter (name=mp3q_talib,				title="Saleh Al-Talib",			pattern="https://cdn.mp3quran.net/audio/saleh-talib/r1/{nnn}.mp3")
+reciter (name=mp3q_zaki,				title="Zaki Daghistani",		pattern="https://cdn.mp3quran.net/audio/zaki-daghistani/r1/{nnn}.mp3")
+
+
+// --- QURANI.IO --------------------------------------------------------------
+
+reciter (name=quran_io_zaid_al_bahri,	title="Zaid bin Musfir Al-Bahri",	pattern="https://qurani.io/quransound/tvq-141/{nnn}.mp3")
+
+
+// --- QURANICAUDIO.COM -------------------------------------------------------
+
+reciter (name=quranic_audio_muaiqly,	title="Maher Al-Muaiqly",			pattern="https://download.quranicaudio.com/quran/maher_256/{nnn}.mp3")
+reciter (name=quranic_audio_shuraym,	title="Su'ud as-Shuraym",			pattern="https://download.quranicaudio.com/quran/sa3ood_al-shuraym/{nnn}.mp3")
+
+
+// --- TVQURAN.COM ------------------------------------------------------------
+// Alternative recording source (disabled).
+
+// reciter (name=tvq_idriss_abkar,		title="Idriss Abkar",				pattern="https://download.tvquran.com/download/TvQuran.com__Abkar/{nnn}.mp3")
+
+
+// ============================================================================
+// END OF CONFIGURATION
+// ============================================================================

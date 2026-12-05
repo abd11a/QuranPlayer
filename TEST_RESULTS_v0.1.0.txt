@@ -1,0 +1,30 @@
+test_bad_declaration (__main__.Tests.test_bad_declaration) ... ok
+test_bad_patterns (__main__.Tests.test_bad_patterns) ... ok
+test_catalog (__main__.Tests.test_catalog) ... ok
+test_deny_default (__main__.Tests.test_deny_default) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_gateway_token_and_range (__main__.Tests.test_gateway_token_and_range) ... ok
+test_import_and_ignore (__main__.Tests.test_import_and_ignore) ... ok
+test_local_files_and_relative_root (__main__.Tests.test_local_files_and_relative_root) ... ok
+test_missing_config (__main__.Tests.test_missing_config) ... ok
+test_parent_starter (__main__.Tests.test_parent_starter) ... ok
+test_placeholders (__main__.Tests.test_placeholders) ... ok
+test_policy (__main__.Tests.test_policy) ... ok
+test_public_dns (__main__.Tests.test_public_dns) ... ok
+test_redirect_reject_before_dns (__main__.Tests.test_redirect_reject_before_dns) ... ok
+test_repeat (__main__.Tests.test_repeat) ... ok
+test_starter (__main__.Tests.test_starter) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.548s
+
+OK
+
+Syntax compilation: PASS (python -m py_compile quranplayer.py).
+Baseline: RemindUs_v0.7.0.19_FULL_SOURCE(1).zip.
+Core tests executed against the actual embedded non-Qt code. The loopback
+transport test used a mocked remote response and an actual local HTTP request.
+No remote server or actual audio decoding was tested. PySide6 was unavailable
+in the environment, and installation did not succeed. Native GUI construction,
+playback, seeking, visual layout, QSettings, window behavior, and executable
+packaging remain untested. No Windows or Fedora acceptance claimed.

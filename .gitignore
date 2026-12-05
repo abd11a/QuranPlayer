@@ -1,0 +1,33 @@
+# Local configuration and recordings
+/reciters.config
+/remindus.config
+/media/
+/Quran/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Build output and release archives
+/build/
+/dist/
+*.spec
+*.exe
+*.zip
+/QuranPlayer
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+*.log.txt
+*.bak
+*.tmp
+.env
+.env.*

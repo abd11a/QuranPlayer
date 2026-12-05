@@ -1,0 +1,26 @@
+test_button_marshalling (__main__.Test.test_button_marshalling) ... ok
+test_clamp_progress (__main__.Test.test_clamp_progress) ... ok
+test_cleanup_properties (__main__.Test.test_cleanup_properties) ... ok
+test_dispatch_current (__main__.Test.test_dispatch_current) ... ok
+test_dispatch_idle (__main__.Test.test_dispatch_idle) ... ok
+test_guid_and_variant (__main__.Test.test_guid_and_variant) ... ok
+test_modal_blocks (__main__.Test.test_modal_blocks) ... ok
+test_paused_and_stopped (__main__.Test.test_paused_and_stopped) ... ok
+test_playing_buttons (__main__.Test.test_playing_buttons) ... ok
+test_previous_stop_next (__main__.Test.test_previous_stop_next) ... ok
+test_progress (__main__.Test.test_progress) ... ok
+test_protected_core (__main__.Test.test_protected_core) ... ok
+test_relaunch_frozen (__main__.Test.test_relaunch_frozen) ... ok
+test_relaunch_source (__main__.Test.test_relaunch_source) ... ok
+test_unknown_duration (__main__.Test.test_unknown_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.026s
+
+OK
+
+PASS: Python syntax compilation (python -m py_compile quranplayer.py).
+PASS: Bash syntax (bash -n build.sh).
+PASS: AST comparison of existing top-level core classes/functions and all Playbox methods except constructor, window flag and close lifecycle hooks.
+Mock tests executed on Linux: platform code extracted from AST; COM calls and UI/audio objects mocked. Native structures using Linux wchar are not a verification of Win32 ABI, native HICON creation, COM marshalling, taskbar events or real rendering.
+NOT RUN: Qt GUI, actual Windows COM, source/executable pinning, thumbnail toolbar, progress, Explorer restart, Always on Top, real playback and builds. PySide6 and PyInstaller unavailable. Prior release tests preserved, not rerun.

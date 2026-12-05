@@ -1,0 +1,35 @@
+QuranPlayer v0.2.0 — validation
+
+test_by_reciter_canonical_sparse (__main__.SequenceTests.test_by_reciter_canonical_sparse) ... ok
+test_by_surah_config_order (__main__.SequenceTests.test_by_surah_config_order) ... ok
+test_completion_after_flip_and_next_reciter (__main__.SequenceTests.test_completion_after_flip_and_next_reciter) ... ok
+test_config_compatibility_and_relative_paths (__main__.SequenceTests.test_config_compatibility_and_relative_paths) ... ok
+test_flip_retains_exact_occurrence_even_if_local_file_removed (__main__.SequenceTests.test_flip_retains_exact_occurrence_even_if_local_file_removed) ... ok
+test_idle_previous_next_in_both_modes (__main__.SequenceTests.test_idle_previous_next_in_both_modes) ... ok
+test_invalid_selection_and_config (__main__.SequenceTests.test_invalid_selection_and_config) ... ok
+test_local_missing_is_excluded (__main__.SequenceTests.test_local_missing_is_excluded) ... ok
+test_mode_flip_idle_no_autoplay (__main__.SequenceTests.test_mode_flip_idle_no_autoplay) ... ok
+test_mode_flip_paused_back_to_reciter (__main__.SequenceTests.test_mode_flip_paused_back_to_reciter) ... ok
+test_mode_flip_while_browsing_and_playing (__main__.SequenceTests.test_mode_flip_while_browsing_and_playing) ... ok
+test_more_than_114_reciters (__main__.SequenceTests.test_more_than_114_reciters) ... ok
+test_no_repeat_stops_both_modes (__main__.SequenceTests.test_no_repeat_stops_both_modes) ... ok
+test_no_selection_while_playing_can_still_pause (__main__.SequenceTests.test_no_selection_while_playing_can_still_pause) ... ok
+test_previous_reciter_and_repeat_one (__main__.SequenceTests.test_previous_reciter_and_repeat_one) ... ok
+test_remote_catalog_unprobed (__main__.SequenceTests.test_remote_catalog_unprobed) ... ok
+test_repeat_all_wrap_both_directions (__main__.SequenceTests.test_repeat_all_wrap_both_directions) ... ok
+test_repeat_one_and_manual_navigation (__main__.SequenceTests.test_repeat_one_and_manual_navigation) ... ok
+test_row_play_reciter_and_pause (__main__.SequenceTests.test_row_play_reciter_and_pause) ... ok
+test_row_play_surah_uses_full_sequence_despite_filter (__main__.SequenceTests.test_row_play_surah_uses_full_sequence_despite_filter) ... ok
+test_same_mode_noop (__main__.SequenceTests.test_same_mode_noop) ... ok
+test_single_recording_repeat (__main__.SequenceTests.test_single_recording_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.047s
+
+OK
+
+PASS: Python compilation and Bash syntax.
+PASS: source comparison: config/parser, catalog, source resolution, streaming gateway, LongFormAudio and segmented seek bar unchanged.
+PASS: WindowSurfaceDrag class identical to RemindUs v0.7.0.19.
+PASS: Windows shell integration unchanged except mode-aware Previous/Next labels.
+LIMITATION: PySide6 unavailable; actual Qt interface, drag gestures, audio/stream continuity, platform behavior and executable packaging were not executed. Headless tests use actual core code and mock selected Playbox methods.

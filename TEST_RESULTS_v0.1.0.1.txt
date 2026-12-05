@@ -1,0 +1,6 @@
+PASS: Python source compilation (compile()).
+PASS: Exact source comparison; only the version, docstring and application startup block changed. Playback, configuration and streaming code unchanged.
+PASS: ICO contains 16, 24, 32, 48, 64, 128 and 256 px transparent images derived from the embedded Radix Play SVG.
+PASS: bash -n build.sh.
+NOT RUN: Windows batch execution, PyInstaller build, Qt GUI startup, taskbar identity/icon rendering, shortcut pinning, playback regression tests. PySide6 and PyInstaller unavailable; Windows native acceptance required.
+Historical v0.1.0 core test results retained separately, not re-executed.
