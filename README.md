@@ -1,9 +1,9 @@
-![GitHub Release](https://img.shields.io/github/v/release/abd11a/QuranPlayer)
-![License](https://img.shields.io/github/license/abd11a/QuranPlayer)
-![GitHub Downloads](https://img.shields.io/github/downloads/abd11a/QuranPlayer/total)
-![GitHub Stars](https://img.shields.io/github/stars/abd11a/QuranPlayer)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/abd11a/QuranPlayer)
-![GitHub Issues](https://img.shields.io/github/issues/abd11a/QuranPlayer)
+![Release](https://img.shields.io/github/v/release/abd11a/QuranPlayer?cacheSeconds=300)
+![License](https://img.shields.io/github/license/abd11a/QuranPlayer?cacheSeconds=300)
+![Downloads](https://img.shields.io/github/downloads/abd11a/QuranPlayer/total?cacheSeconds=300)
+![Stars](https://img.shields.io/github/stars/abd11a/QuranPlayer?cacheSeconds=300)
+![Last Commit](https://img.shields.io/github/last-commit/abd11a/QuranPlayer?cacheSeconds=300)
+![Issues](https://img.shields.io/github/issues/abd11a/QuranPlayer?cacheSeconds=300)
 
 # QuranPlayer v0.2.0
 
