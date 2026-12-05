@@ -1,6 +1,15 @@
+![GitHub Release](https://img.shields.io/github/v/release/abd11a/QuranPlayer)
+![License](https://img.shields.io/github/license/abd11a/QuranPlayer)
+![GitHub Downloads](https://img.shields.io/github/downloads/abd11a/QuranPlayer/total)
+![GitHub Stars](https://img.shields.io/github/stars/abd11a/QuranPlayer)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/abd11a/QuranPlayer)
+![GitHub Issues](https://img.shields.io/github/issues/abd11a/QuranPlayer)
+
 # QuranPlayer v0.2.0
 
-Standalone Quran Playbox derived from RemindUs v0.7.0.19. One Python source file, embedded dark QSS, Radix SVGs, and the original 114-Surah catalog. No RemindUs import, theme folder, icon folder, or CSV required. The ICO is used at build time and optionally by Windows when pinning a direct Python-script launch; a built executable needs no external icon.
+A lightweight, open-source desktop Quran audio player
+supporting local recordings, secure online streaming
+and comparative recitation listening.
 
 ![QuranPlayer — Main Interface](screenshots/QuranPlayer.png)
 
