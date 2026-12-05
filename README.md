@@ -2,6 +2,8 @@
 
 Standalone Quran Playbox derived from RemindUs v0.7.0.19. One Python source file, embedded dark QSS, Radix SVGs, and the original 114-Surah catalog. No RemindUs import, theme folder, icon folder, or CSV required. The ICO is used at build time and optionally by Windows when pinning a direct Python-script launch; a built executable needs no external icon.
 
+![QuranPlayer — Main Interface](screenshots/QuranPlayer.png)
+
 ## Quick start
 
 Use the same Python environment as RemindUs (PySide6, including Qt Multimedia and QtSvg). If needed, install PySide6 using `python -m pip install PySide6`. The parent release specifies PySide6>=6.12,<6.13.
